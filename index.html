@@ -32,13 +32,11 @@
     };
   </script>
   <style>
-    /* Ajustes finos de rolagem e animação */
     html {
       scroll-behavior: smooth;
       background-color: #09090b;
       color: #fafafa;
     }
-    /* Animação sutil para conclusão de série/cronômetro */
     @keyframes pulse-ring {
       0% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.45); }
       70% { box-shadow: 0 0 0 8px rgba(59, 130, 246, 0); }
@@ -47,7 +45,6 @@
     .timer-active {
       animation: pulse-ring 1.8s infinite;
     }
-    /* Contorno de alto contraste para leitura nítida da logo sobre fundo escuro */
     .logo-title-outline {
       color: #0B2244;
       -webkit-text-stroke: 2px #f8fafc;
@@ -69,14 +66,11 @@
   <!-- ========================================================= -->
   <main id="home-view" class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-14 space-y-10 transition-opacity duration-300">
 
-    <!-- Topo: Logo MEU TREINO sem fundo (transparente) com borda no emblema e nas letras -->
     <section aria-label="Identidade Visual Meu Treino" class="flex flex-col items-center justify-center">
       <div class="w-full max-w-md py-2 sm:py-4 flex flex-col items-center text-center relative">
-        <!-- Brilhos sutis ambientais atrás da logo transparente -->
         <div class="absolute top-4 left-1/4 w-36 h-36 bg-sky-500/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute top-6 right-1/4 w-36 h-36 bg-orange-500/15 rounded-full blur-3xl pointer-events-none"></div>
 
-        <!-- Logo SVG vetorial sem fundo e com contorno branco nítido -->
         <svg viewBox="0 0 220 155" class="w-44 sm:w-52 h-auto drop-shadow-[0_6px_18px_rgba(0,0,0,0.85)] relative z-10" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Meu Treino">
           <defs>
             <linearGradient id="shieldBlue" x1="55" y1="15" x2="110" y2="135" gradientUnits="userSpaceOnUse">
@@ -98,36 +92,20 @@
             </linearGradient>
           </defs>
 
-          <!-- Grupo do emblema com contorno claro para destaque no fundo escuro -->
           <g stroke="#F8FAFC" stroke-width="2.2" stroke-linejoin="round" style="paint-order: stroke fill;">
-            <!-- Metade Esquerda do Escudo (Azul) -->
             <path d="M107 14 C91 21 72 25 54 27 C54 62 63 90 80 110 L86 103 C72 86 64 62 64 35 C79 33 93 29 107 23 Z" fill="url(#shieldBlue)" />
-
-            <!-- Metade Direita do Escudo (Laranja) -->
             <path d="M133 21 C144 24 155 26 166 27 C166 32 166 37 165 42 L156 45 C156 41 156 38 156 35 C148 34 140 32 132 30 Z" fill="url(#shieldOrange)" />
             <path d="M164 56 C160 95 141 124 110 143 C101 137 93 130 86 122 L94 116 C99 122 104 127 110 131 C134 115 150 91 154 60 Z" fill="url(#shieldOrange)" />
-
-            <!-- Cabeça do Corredor -->
             <circle cx="121" cy="24" r="10.5" fill="url(#runnerGrad)" />
-
-            <!-- Braço esquerdo / Tronco / Perna traseira estilizados -->
             <path d="M72 64 C74 44 92 33 111 38 C120 40 124 48 121 57 L111 73 L99 63 L107 50 C96 46 82 52 72 64 Z" fill="url(#runnerGrad)" />
-
-            <!-- Perna dianteira em impulso -->
             <path d="M98 71 L113 85 C101 102 82 117 55 133 C67 113 81 92 98 71 Z" fill="url(#runnerGrad)" />
-
-            <!-- Perna dobrada inferior -->
             <path d="M126 78 C134 86 134 98 124 106 C115 113 103 115 92 114 C103 108 113 101 118 92 L126 78 Z" fill="url(#runnerGrad)" />
-
-            <!-- Braço direito estendido -->
             <path d="M124 44 L138 51 L130 60 L121 54 Z" fill="url(#runnerGrad)" />
           </g>
 
-          <!-- Seta Ascendente Laranja atravessando o escudo com borda branca -->
           <path d="M77 101 L101 77 L117 92 L160 44 L151 36 L181 26 L173 56 L165 49 L118 104 L101 89 L81 106 Z" fill="url(#arrowGrad)" stroke="#F8FAFC" stroke-width="2.5" stroke-linejoin="round" style="paint-order: stroke fill;" />
         </svg>
 
-        <!-- Tipografia da Marca com contorno branco nítido para leitura perfeita -->
         <div class="mt-1 leading-none tracking-tight select-none relative z-10">
           <div class="text-4xl sm:text-5xl font-extrabold logo-title-outline">MEU</div>
           <div class="text-4xl sm:text-5xl font-extrabold logo-title-outline -mt-0.5">TREINO</div>
@@ -138,7 +116,6 @@
       </div>
     </section>
 
-    <!-- Seleção de Alunos (Fiel ao rascunho: Carol | Luciene | +) -->
     <section aria-labelledby="titulo-alunos" class="space-y-5">
       <div class="flex items-center justify-between px-1">
         <div>
@@ -154,20 +131,18 @@
         </span>
       </div>
 
-      <!-- Grid Horizontal / Responsivo inspirada no rascunho -->
       <div id="students-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-stretch">
-        <!-- Cards dos alunos + botão "+" renderizados via JavaScript -->
+        <!-- Renderizado via JavaScript -->
       </div>
     </section>
 
   </main>
 
   <!-- ========================================================= -->
-  <!-- VIEW 2: PÁGINA DA FICHA DE TREINO (CAROL / ALUNOS)        -->
+  <!-- VIEW 2: PÁGINA DA FICHA DE TREINO (CAROL / LUCIENE)       -->
   <!-- ========================================================= -->
   <div id="workout-view" class="hidden max-w-3xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
 
-    <!-- Barra Superior de Navegação (Voltar para Alunos) -->
     <div class="flex items-center justify-between">
       <button
         id="back-to-home-btn"
@@ -185,14 +160,12 @@
       </span>
     </div>
 
-    <!-- 1. CABEÇALHO -->
+    <!-- CABEÇALHO -->
     <header class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-7 shadow-xl relative overflow-hidden">
-      <!-- Brilho decorativo sutil no topo -->
       <div class="absolute -top-24 -right-24 w-56 h-56 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute -bottom-24 -left-24 w-56 h-56 bg-red-600/10 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="relative z-10 space-y-4">
-        <!-- Badges / Subtítulo -->
         <div class="flex flex-wrap items-center gap-2 text-xs font-semibold tracking-wider uppercase">
           <span id="header-student-badge" class="px-2.5 py-1 rounded-full bg-blue-500/15 text-blue-400 border border-blue-500/30">
             CAROL
@@ -207,7 +180,6 @@
           </span>
         </div>
 
-        <!-- Título Principal + Botão de Reiniciar Treino -->
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <h1 id="header-main-title" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
@@ -230,7 +202,6 @@
           </button>
         </div>
 
-        <!-- Barra de Progresso do Dia -->
         <div class="pt-2 space-y-2">
           <div class="flex items-center justify-between text-xs font-medium">
             <span id="progress-label" class="text-zinc-400">Progresso do Treino A hoje</span>
@@ -253,22 +224,21 @@
       </div>
     </header>
 
-    <!-- 2. RESUMO DA FICHA DO ALUNO ATIVO -->
+    <!-- RESUMO -->
     <section aria-labelledby="perfil-heading" class="space-y-3">
       <h2 id="perfil-heading" class="text-sm font-bold uppercase tracking-wider text-zinc-400 px-1">
         Resumo da ficha da Carol
       </h2>
       <div id="summary-cards-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <!-- Cards de resumo renderizados dinamicamente -->
+        <!-- Renderizado via JS -->
       </div>
       <div id="summary-priority-box" class="bg-graphite/90 border border-borderSubtle rounded-2xl p-4 text-xs sm:text-sm text-zinc-300 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-        <!-- Prioridade e tag clínica renderizadas dinamicamente -->
+        <!-- Renderizado via JS -->
       </div>
     </section>
 
-    <!-- 3. SELETOR DE FICHAS (TREINO A · TREINO B · TREINO C) + EXERCÍCIOS -->
+    <!-- ABAS E EXERCÍCIOS -->
     <section aria-labelledby="treino-heading" class="space-y-4">
-      <!-- Abas de seleção rápida dos treinos -->
       <div class="grid grid-cols-3 gap-2.5 bg-graphite p-2 rounded-2xl border border-borderSubtle shadow-md" role="tablist" aria-label="Selecionar Ficha de Treino">
         <button
           id="tab-btn-A"
@@ -307,7 +277,6 @@
         </button>
       </div>
 
-      <!-- Cabeçalho Dinâmico da Ficha Selecionada -->
       <div class="bg-graphite/90 border border-borderSubtle rounded-2xl p-5 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
@@ -323,32 +292,30 @@
           </span>
         </div>
 
-        <!-- Orientações específicas da Ficha Atual -->
         <div class="p-3.5 rounded-xl bg-zinc-900/90 border border-zinc-800 space-y-2">
           <h3 id="workout-guidelines-title" class="text-xs font-bold uppercase tracking-wider text-zinc-400">
             Orientações desta sessão:
           </h3>
           <ul id="workout-guidelines-list" class="space-y-1.5 text-xs sm:text-sm text-zinc-300">
-            <!-- Orientações inseridas dinamicamente -->
+            <!-- Renderizado via JS -->
           </ul>
         </div>
       </div>
 
-      <!-- Lista de Exercícios + Cardio Final Renderizada Dinamicamente -->
       <div id="exercises-list" class="space-y-4">
-        <!-- Cartões dos exercícios inseridos via JavaScript -->
+        <!-- Renderizado via JS -->
       </div>
     </section>
 
-    <!-- 4. SEÇÕES INFORMATIVAS DINÂMICAS DO ALUNO (50 MIN, PROGRESSÃO, MOUNJARO, AVALIAÇÃO, RECOMENDAÇÃO) -->
+    <!-- SEÇÕES INFORMATIVAS -->
     <div id="student-info-sections" class="space-y-8">
-      <!-- Conteúdo específico da Carol ou da Luciene renderizado via JavaScript -->
+      <!-- Renderizado via JS -->
     </div>
 
   </div>
 
   <!-- ========================================================= -->
-  <!-- VIEW 3: VISUALIZAÇÃO DE ALUNO EM MONTAGEM (LUCIENE / NOVOS)-->
+  <!-- VIEW 3: VISUALIZAÇÃO DE ALUNO EM MONTAGEM                 -->
   <!-- ========================================================= -->
   <div id="placeholder-student-view" class="hidden max-w-3xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-6">
     <div class="flex items-center justify-between">
@@ -371,7 +338,7 @@
             Ficha em estruturação
           </span>
           <h2 id="placeholder-student-title" class="text-2xl sm:text-3xl font-extrabold text-white mt-2">
-            💪 MEU TREINO — LUCIENE
+            💪 MEU TREINO — NOVO ALUNO
           </h2>
         </div>
         <button
@@ -414,7 +381,7 @@
     </div>
   </div>
 
-  <!-- MODAL: CADASTRAR NOVO ALUNO (BOTÃO +) -->
+  <!-- MODAL: CADASTRAR NOVO ALUNO -->
   <div
     id="add-student-modal"
     class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
@@ -478,7 +445,7 @@
             </label>
             <select
               id="student-freq-input"
-              class="w-full px-3 py-2.5 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white focus:outline-none focus:border-blue-500"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white focus:outline-none focus:border-blue-500"
             >
               <option value="2 vezes por semana">2x / semana</option>
               <option value="3 vezes por semana" selected>3x / semana</option>
@@ -493,7 +460,7 @@
             </label>
             <select
               id="student-level-input"
-              class="w-full px-3 py-2.5 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white focus:outline-none focus:border-blue-500"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white focus:outline-none focus:border-blue-500"
             >
               <option value="Iniciante" selected>Iniciante</option>
               <option value="Intermediário">Intermediário</option>
@@ -521,7 +488,7 @@
     </div>
   </div>
 
-  <!-- MODAL DE DEMONSTRAÇÃO E INSTRUÇÕES DETALHADAS -->
+  <!-- MODAL DE DEMONSTRAÇÃO COM GIF ANIMADO E FALLBACK SVG -->
   <div
     id="demo-modal"
     class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm transition-opacity"
@@ -529,8 +496,7 @@
     aria-modal="true"
     aria-labelledby="modal-title"
   >
-    <div class="bg-graphite border border-zinc-700/80 rounded-2xl max-w-lg w-full p-5 sm:p-6 shadow-2xl space-y-5 relative animate-fadeIn">
-      <!-- Cabeçalho do Modal -->
+    <div class="bg-graphite border border-zinc-700/80 rounded-2xl max-w-lg w-full p-5 sm:p-6 shadow-2xl space-y-5 relative">
       <div class="flex items-start justify-between gap-4 border-b border-borderSubtle pb-4">
         <div>
           <span id="modal-badge" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-500/15 text-blue-400 border border-blue-500/30">
@@ -552,28 +518,25 @@
         </button>
       </div>
 
-      <!-- Ilustração SVG Ampliada -->
-      <div id="modal-illustration" class="w-full h-40 rounded-xl bg-zinc-900/90 border border-borderSubtle flex items-center justify-center p-4">
-        <!-- SVG inserido via JS -->
+      <!-- Exibição de GIF Animado Real com Fallback Automático para SVG -->
+      <div id="modal-illustration" class="w-full h-56 rounded-xl bg-white border border-borderSubtle flex items-center justify-center overflow-hidden relative">
+        <!-- Inserido dinamicamente via JS -->
       </div>
 
-      <!-- Passo a passo de execução -->
       <div class="space-y-3">
         <h4 class="text-xs font-bold uppercase tracking-wider text-zinc-400">
           Passo a passo de execução
         </h4>
         <ol id="modal-steps" class="space-y-2 text-sm text-zinc-200 list-decimal list-inside">
-          <!-- Passos inseridos via JS -->
+          <!-- Inserido via JS -->
         </ol>
       </div>
 
-      <!-- Dica de Postura e Segurança -->
       <div class="p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/25 text-xs sm:text-sm text-blue-200">
         <strong class="text-blue-400 block mb-0.5">Dica de postura:</strong>
         <span id="modal-posture">Dica aqui</span>
       </div>
 
-      <!-- Botão Fechar -->
       <div class="pt-1">
         <button
           id="modal-confirm-btn"
@@ -586,7 +549,7 @@
     </div>
   </div>
 
-  <!-- CAIXA DE MENSAGEM / NOTIFICAÇÃO (Substitui alert()) -->
+  <!-- TOAST NOTIFICATION -->
   <div
     id="toast-notification"
     class="fixed bottom-5 right-5 left-5 sm:left-auto sm:w-80 z-50 hidden items-center gap-3 p-4 rounded-xl bg-zinc-900 border border-blue-500/50 shadow-2xl text-sm text-white"
@@ -596,179 +559,123 @@
   </div>
 
   <script>
-    // Ilustrações SVG reutilizáveis por categoria de movimento
-    const SVG_ICONS = {
-      legPress: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <path d="M22 68 L45 45 L45 68" stroke="#52525b" />
-          <line x1="25" y1="42" x2="45" y2="62" stroke="#93c5fd" stroke-width="3.5" />
-          <circle cx="23" cy="36" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M45 62 L66 46 L84 32" stroke="#fafafa" stroke-width="3.5" />
-          <line x1="78" y1="22" x2="96" y2="40" stroke="#ef4444" stroke-width="4" />
-          <path d="M72 24 L82 16" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `,
-      legExtension: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <path d="M32 24 L32 50 L58 50 M36 50 L36 68" stroke="#52525b" />
-          <circle cx="40" cy="24" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M40 31 L40 47 L62 47 L88 42" stroke="#fafafa" stroke-width="3.5" />
-          <circle cx="88" cy="46" r="4" fill="#ef4444" stroke="none" />
-          <path d="M74 60 A 20 20 0 0 0 92 46" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `,
-      legCurl: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <path d="M22 46 L72 46 L78 68 M30 46 L26 68" stroke="#52525b" />
-          <circle cx="24" cy="38" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="30" y1="42" x2="72" y2="42" stroke="#93c5fd" stroke-width="3.5" />
-          <path d="M72 42 L86 22" stroke="#fafafa" stroke-width="3.5" />
-          <circle cx="89" cy="24" r="4" fill="#ef4444" stroke="none" />
-          <path d="M95 36 A 18 18 0 0 0 92 20" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `,
-      chestPress: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <path d="M40 24 L40 54 L60 54 M44 54 L44 68" stroke="#52525b" />
-          <circle cx="48" cy="24" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M47 31 L47 50 L62 50 L64 66" stroke="#93c5fd" stroke-width="3.5" />
-          <line x1="48" y1="36" x2="78" y2="36" stroke="#fafafa" stroke-width="3.5" />
-          <line x1="78" y1="26" x2="78" y2="46" stroke="#ef4444" stroke-width="3.5" />
-          <line x1="84" y1="36" x2="96" y2="36" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `,
-      seatedRow: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <rect x="26" y="54" width="28" height="14" rx="2" stroke="#52525b" />
-          <circle cx="38" cy="24" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M38 31 L38 51 L68 48" stroke="#93c5fd" stroke-width="3.5" />
-          <polyline points="38,36 28,42 46,42" stroke="#fafafa" stroke-width="3" />
-          <line x1="46" y1="42" x2="88" y2="42" stroke="#ef4444" stroke-width="2.5" />
-          <rect x="88" y="20" width="10" height="48" rx="2" stroke="#52525b" />
-        </svg>
-      `,
-      crunchMachine: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <path d="M38 50 L62 50 L62 68 M42 50 L42 68" stroke="#52525b" />
-          <circle cx="52" cy="24" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M46 31 Q52 42 46 48 L64 48 L68 66" stroke="#fafafa" stroke-width="3.5" />
-          <path d="M48 33 L58 28" stroke="#ef4444" stroke-width="3" />
-          <path d="M62 24 A 16 16 0 0 1 70 38" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `,
-      squat: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <line x1="42" y1="14" x2="42" y2="68" stroke="#52525b" />
-          <line x1="78" y1="14" x2="78" y2="68" stroke="#52525b" />
-          <line x1="32" y1="28" x2="88" y2="28" stroke="#ef4444" stroke-width="3" />
-          <circle cx="60" cy="20" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M60 27 L52 44 L66 52 L60 66" stroke="#fafafa" stroke-width="3.5" />
-        </svg>
-      `,
-      hipThrust: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <rect x="20" y="44" width="22" height="24" rx="2" stroke="#52525b" />
-          <circle cx="34" cy="34" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M40 40 L68 40 L84 66" stroke="#fafafa" stroke-width="3.5" />
-          <circle cx="64" cy="36" r="5" fill="#ef4444" stroke="none" />
-          <line x1="64" y1="26" x2="64" y2="16" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `,
-      abductor: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <circle cx="60" cy="20" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="60" y1="27" x2="60" y2="48" stroke="#93c5fd" stroke-width="3.5" />
-          <path d="M60 48 L40 56 L36 68 M60 48 L80 56 L84 68" stroke="#fafafa" stroke-width="3.5" />
-          <path d="M34 46 L24 46 M86 46 L96 46" stroke="#ef4444" stroke-width="2.5" />
-        </svg>
-      `,
-      latPulldown: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <line x1="60" y1="10" x2="60" y2="22" stroke="#52525b" />
-          <line x1="36" y1="22" x2="84" y2="22" stroke="#ef4444" stroke-width="3" />
-          <circle cx="60" cy="32" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="60" y1="39" x2="60" y2="62" stroke="#93c5fd" stroke-width="3.5" />
-          <polyline points="38,22 44,38 60,40 76,38 82,22" stroke="#fafafa" stroke-width="3" />
-        </svg>
-      `,
-      shoulderPress: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <circle cx="60" cy="34" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="60" y1="41" x2="60" y2="64" stroke="#93c5fd" stroke-width="3.5" />
-          <polyline points="42,18 44,38 60,42 76,38 78,18" stroke="#fafafa" stroke-width="3" />
-          <line x1="34" y1="18" x2="50" y2="18" stroke="#ef4444" stroke-width="3" />
-          <line x1="70" y1="18" x2="86" y2="18" stroke="#ef4444" stroke-width="3" />
-        </svg>
-      `,
-      tricepsRope: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <line x1="78" y1="12" x2="78" y2="42" stroke="#52525b" />
-          <circle cx="48" cy="22" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="48" y1="29" x2="48" y2="66" stroke="#93c5fd" stroke-width="3.5" />
-          <polyline points="48,33 56,42 76,42" stroke="#fafafa" stroke-width="3" />
-          <path d="M78 42 L72 52 M78 42 L84 52" stroke="#ef4444" stroke-width="3" />
-        </svg>
-      `,
-      stiffDumbbell: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <circle cx="76" cy="30" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M70 33 L46 42 L48 66" stroke="#fafafa" stroke-width="3.5" />
-          <line x1="66" y1="35" x2="66" y2="54" stroke="#93c5fd" stroke-width="3" />
-          <rect x="61" y="53" width="10" height="5" rx="1" fill="#ef4444" stroke="none" />
-        </svg>
-      `,
-      bicepsCurl: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <circle cx="52" cy="20" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="52" y1="27" x2="52" y2="66" stroke="#93c5fd" stroke-width="3.5" />
-          <polyline points="52,32 54,46 72,36" stroke="#fafafa" stroke-width="3" />
-          <rect x="68" y="31" width="10" height="5" rx="1" fill="#ef4444" stroke="none" />
-        </svg>
-      `,
-      cardioTreadmill: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <path d="M24 62 L92 56 M84 56 L94 24 L86 22" stroke="#52525b" stroke-width="3" />
-          <circle cx="58" cy="20" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M58 27 L56 42 L46 56 M56 42 L68 55" stroke="#fafafa" stroke-width="3" />
-          <path d="M57 31 L68 36 M57 31 L48 37" stroke="#93c5fd" stroke-width="2.5" />
-        </svg>
-      `,
-      cardioBike: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <circle cx="42" cy="56" r="10" stroke="#52525b" />
-          <path d="M42 56 L58 38 L78 26 M52 44 L44 38" stroke="#52525b" />
-          <circle cx="58" cy="18" r="5" fill="#3b82f6" stroke="none" />
-          <path d="M56 24 L46 38 L56 52 M56 26 L74 28" stroke="#fafafa" stroke-width="3" />
-        </svg>
-      `,
-      calfRaise: `
-        <svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" />
-          <rect x="44" y="60" width="24" height="8" rx="1.5" stroke="#52525b" />
-          <circle cx="56" cy="18" r="5" fill="#3b82f6" stroke="none" />
-          <line x1="56" y1="25" x2="56" y2="45" stroke="#93c5fd" stroke-width="3.5" />
-          <path d="M56 45 L56 57 L62 60" stroke="#fafafa" stroke-width="3.5" />
-          <path d="M44 26 L68 26" stroke="#ef4444" stroke-width="3" />
-          <path d="M76 58 L76 46" stroke="#3b82f6" stroke-width="2" />
-        </svg>
-      `
+    // Dicionário exato com todos os 19 GIFs da sua pasta do Google Drive
+    const EXERCISE_MEDIA = {
+      legPress: {
+        gif: 'https://lh3.googleusercontent.com/d/1UAsMwrN8emxOWan8_6UEgy-k0kMIBJ5J',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M22 68 L45 45 L45 68" stroke="#52525b" /><line x1="25" y1="42" x2="45" y2="62" stroke="#93c5fd" stroke-width="3.5" /><circle cx="23" cy="36" r="5" fill="#3b82f6" stroke="none" /><path d="M45 62 L66 46 L84 32" stroke="#fafafa" stroke-width="3.5" /><line x1="78" y1="22" x2="96" y2="40" stroke="#ef4444" stroke-width="4" /><path d="M72 24 L82 16" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      legPressLight: {
+        gif: 'https://lh3.googleusercontent.com/d/1p1fvtAYiGU9PXi47jQem2N_gXrtmdmuS',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M22 68 L45 45 L45 68" stroke="#52525b" /><line x1="25" y1="42" x2="45" y2="62" stroke="#93c5fd" stroke-width="3.5" /><circle cx="23" cy="36" r="5" fill="#3b82f6" stroke="none" /><path d="M45 62 L66 46 L84 32" stroke="#fafafa" stroke-width="3.5" /><line x1="78" y1="22" x2="96" y2="40" stroke="#ef4444" stroke-width="4" /><path d="M72 24 L82 16" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      legExtension: {
+        gif: 'https://lh3.googleusercontent.com/d/1UyWwkTAJviBK4QmmiKd9bdscaIivc0q2',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M32 24 L32 50 L58 50 M36 50 L36 68" stroke="#52525b" /><circle cx="40" cy="24" r="5" fill="#3b82f6" stroke="none" /><path d="M40 31 L40 47 L62 47 L88 42" stroke="#fafafa" stroke-width="3.5" /><circle cx="88" cy="46" r="4" fill="#ef4444" stroke="none" /><path d="M74 60 A 20 20 0 0 0 92 46" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      legCurl: {
+        gif: 'https://lh3.googleusercontent.com/d/1lceriIDnXgWX_K1sq1PS6PAUlLPjH3j0',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M22 46 L72 46 L78 68 M30 46 L26 68" stroke="#52525b" /><circle cx="24" cy="38" r="5" fill="#3b82f6" stroke="none" /><line x1="30" y1="42" x2="72" y2="42" stroke="#93c5fd" stroke-width="3.5" /><path d="M72 42 L86 22" stroke="#fafafa" stroke-width="3.5" /><circle cx="89" cy="24" r="4" fill="#ef4444" stroke="none" /><path d="M95 36 A 18 18 0 0 0 92 20" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      proneLegCurl: {
+        gif: 'https://lh3.googleusercontent.com/d/1Y1gsan5thX-TU0aoVGoRH7_DS3wkH4iU',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M22 46 L72 46 L78 68 M30 46 L26 68" stroke="#52525b" /><circle cx="24" cy="38" r="5" fill="#3b82f6" stroke="none" /><line x1="30" y1="42" x2="72" y2="42" stroke="#93c5fd" stroke-width="3.5" /><path d="M72 42 L86 22" stroke="#fafafa" stroke-width="3.5" /><circle cx="89" cy="24" r="4" fill="#ef4444" stroke="none" /><path d="M95 36 A 18 18 0 0 0 92 20" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      chestPress: {
+        gif: 'https://lh3.googleusercontent.com/d/15cYydg1AfbZVuAjMxhEGzjJiNE-W-Ejm',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M40 24 L40 54 L60 54 M44 54 L44 68" stroke="#52525b" /><circle cx="48" cy="24" r="5" fill="#3b82f6" stroke="none" /><path d="M47 31 L47 50 L62 50 L64 66" stroke="#93c5fd" stroke-width="3.5" /><line x1="48" y1="36" x2="78" y2="36" stroke="#fafafa" stroke-width="3.5" /><line x1="78" y1="26" x2="78" y2="46" stroke="#ef4444" stroke-width="3.5" /><line x1="84" y1="36" x2="96" y2="36" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      seatedRow: {
+        gif: 'https://lh3.googleusercontent.com/d/1WiBRM1AHWhBLT6EhOq15cfNyfGoGC-AT',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><rect x="26" y="54" width="28" height="14" rx="2" stroke="#52525b" /><circle cx="38" cy="24" r="5" fill="#3b82f6" stroke="none" /><path d="M38 31 L38 51 L68 48" stroke="#93c5fd" stroke-width="3.5" /><polyline points="38,36 28,42 46,42" stroke="#fafafa" stroke-width="3" /><line x1="46" y1="42" x2="88" y2="42" stroke="#ef4444" stroke-width="2.5" /><rect x="88" y="20" width="10" height="48" rx="2" stroke="#52525b" /></svg>`
+      },
+      crunchMachine: {
+        gif: 'https://lh3.googleusercontent.com/d/18j6lw1UW6bgDFiXvikwi3_CMKmNemdFQ',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M38 50 L62 50 L62 68 M42 50 L42 68" stroke="#52525b" /><circle cx="52" cy="24" r="5" fill="#3b82f6" stroke="none" /><path d="M46 31 Q52 42 46 48 L64 48 L68 66" stroke="#fafafa" stroke-width="3.5" /><path d="M48 33 L58 28" stroke="#ef4444" stroke-width="3" /><path d="M62 24 A 16 16 0 0 1 70 38" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      squatSmith: {
+        gif: 'https://lh3.googleusercontent.com/d/1Rf-N_UwgSxu2z3XblWiRv1KYDHeiDx3x',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><line x1="42" y1="14" x2="42" y2="68" stroke="#52525b" /><line x1="78" y1="14" x2="78" y2="68" stroke="#52525b" /><line x1="32" y1="28" x2="88" y2="28" stroke="#ef4444" stroke-width="3" /><circle cx="60" cy="20" r="5" fill="#3b82f6" stroke="none" /><path d="M60 27 L52 44 L66 52 L60 66" stroke="#fafafa" stroke-width="3.5" /></svg>`
+      },
+      gobletSquat: {
+        gif: 'https://lh3.googleusercontent.com/d/126HR4yx53M3oQqMMUowWu-DqoA1Bug-5',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="60" cy="20" r="5" fill="#3b82f6" stroke="none" /><path d="M60 27 L52 44 L66 52 L60 66" stroke="#fafafa" stroke-width="3.5" /></svg>`
+      },
+      hipThrust: {
+        gif: 'https://lh3.googleusercontent.com/d/1GyaAs9wBlHa_sMDb_fqKCkbcM_Jj4Dbt',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><rect x="20" y="44" width="22" height="24" rx="2" stroke="#52525b" /><circle cx="34" cy="34" r="5" fill="#3b82f6" stroke="none" /><path d="M40 40 L68 40 L84 66" stroke="#fafafa" stroke-width="3.5" /><circle cx="64" cy="36" r="5" fill="#ef4444" stroke="none" /><line x1="64" y1="26" x2="64" y2="16" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      hipThrustLuciene: {
+        gif: 'https://lh3.googleusercontent.com/d/1cFtPBXl4J4wCOHyFFhNkxGzaMVGBvQpl',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><rect x="20" y="44" width="22" height="24" rx="2" stroke="#52525b" /><circle cx="34" cy="34" r="5" fill="#3b82f6" stroke="none" /><path d="M40 40 L68 40 L84 66" stroke="#fafafa" stroke-width="3.5" /><circle cx="64" cy="36" r="5" fill="#ef4444" stroke="none" /><line x1="64" y1="26" x2="64" y2="16" stroke="#3b82f6" stroke-width="2" /></svg>`
+      },
+      abductor: {
+        gif: 'https://lh3.googleusercontent.com/d/1zVxgGU_gASUjhWxTmze5pTMzDh_ZAs-8',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="60" cy="20" r="5" fill="#3b82f6" stroke="none" /><line x1="60" y1="27" x2="60" y2="48" stroke="#93c5fd" stroke-width="3.5" /><path d="M60 48 L40 56 L36 68 M60 48 L80 56 L84 68" stroke="#fafafa" stroke-width="3.5" /><path d="M34 46 L24 46 M86 46 L96 46" stroke="#ef4444" stroke-width="2.5" /></svg>`
+      },
+      latPulldown: {
+        gif: 'https://lh3.googleusercontent.com/d/17T6VZPzDiUl_ge3-XerSZLsV-h28XQT9',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><line x1="60" y1="10" x2="60" y2="22" stroke="#52525b" /><line x1="36" y1="22" x2="84" y2="22" stroke="#ef4444" stroke-width="3" /><circle cx="60" cy="32" r="5" fill="#3b82f6" stroke="none" /><line x1="60" y1="39" x2="60" y2="62" stroke="#93c5fd" stroke-width="3.5" /><polyline points="38,22 44,38 60,40 76,38 82,22" stroke="#fafafa" stroke-width="3" /></svg>`
+      },
+      shoulderPress: {
+        gif: 'https://lh3.googleusercontent.com/d/14TrQsHX6SG2WGXRz746mgC0vcWNqvY2v',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="60" cy="34" r="5" fill="#3b82f6" stroke="none" /><line x1="60" y1="41" x2="60" y2="64" stroke="#93c5fd" stroke-width="3.5" /><polyline points="42,18 44,38 60,42 76,38 78,18" stroke="#fafafa" stroke-width="3" /><line x1="34" y1="18" x2="50" y2="18" stroke="#ef4444" stroke-width="3" /><line x1="70" y1="18" x2="86" y2="18" stroke="#ef4444" stroke-width="3" /></svg>`
+      },
+      tricepsRope: {
+        gif: 'https://lh3.googleusercontent.com/d/11floeGWD2W7yuOYgEULch9l1c_b5ONIx',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><line x1="78" y1="12" x2="78" y2="42" stroke="#52525b" /><circle cx="48" cy="22" r="5" fill="#3b82f6" stroke="none" /><line x1="48" y1="29" x2="48" y2="66" stroke="#93c5fd" stroke-width="3.5" /><polyline points="48,33 56,42 76,42" stroke="#fafafa" stroke-width="3" /><path d="M78 42 L72 52 M78 42 L84 52" stroke="#ef4444" stroke-width="3" /></svg>`
+      },
+      stiffDumbbell: {
+        gif: 'https://lh3.googleusercontent.com/d/1YNsPuVHjM28s8kPx1hxxcaB7eLKT0JOU',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="76" cy="30" r="5" fill="#3b82f6" stroke="none" /><path d="M70 33 L46 42 L48 66" stroke="#fafafa" stroke-width="3.5" /><line x1="66" y1="35" x2="66" y2="54" stroke="#93c5fd" stroke-width="3" /><rect x="61" y="53" width="10" height="5" rx="1" fill="#ef4444" stroke="none" /></svg>`
+      },
+      bicepsCurl: {
+        gif: 'https://lh3.googleusercontent.com/d/1Jyqs7e1IcgcnitGmB38gPDTJfZUgAOBf',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="52" cy="20" r="5" fill="#3b82f6" stroke="none" /><line x1="52" y1="27" x2="52" y2="66" stroke="#93c5fd" stroke-width="3.5" /><polyline points="52,32 54,46 72,36" stroke="#fafafa" stroke-width="3" /><rect x="68" y="31" width="10" height="5" rx="1" fill="#ef4444" stroke="none" /></svg>`
+      },
+      bicepsMachine: {
+        gif: 'https://lh3.googleusercontent.com/d/1EEvJden-DWpkakgtc7snR5EARzcz0uAR',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="52" cy="20" r="5" fill="#3b82f6" stroke="none" /><line x1="52" y1="27" x2="52" y2="66" stroke="#93c5fd" stroke-width="3.5" /><polyline points="52,32 54,46 72,36" stroke="#fafafa" stroke-width="3" /><rect x="68" y="31" width="10" height="5" rx="1" fill="#ef4444" stroke="none" /></svg>`
+      },
+      cardioTreadmill: {
+        gif: 'https://lh3.googleusercontent.com/d/1FU96ui6dOb5gpFuglzTbZDiNV5DrJTxy',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M24 62 L92 56 M84 56 L94 24 L86 22" stroke="#52525b" stroke-width="3" /><circle cx="58" cy="20" r="5" fill="#3b82f6" stroke="none" /><path d="M58 27 L56 42 L46 56 M56 42 L68 55" stroke="#fafafa" stroke-width="3" /><path d="M57 31 L68 36 M57 31 L48 37" stroke="#93c5fd" stroke-width="2.5" /></svg>`
+      },
+      cardioFinal: {
+        gif: 'https://lh3.googleusercontent.com/d/1NvJUqsK6Ce2x90yDayJ1xtaGUZC4GSLV',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><path d="M24 62 L92 56 M84 56 L94 24 L86 22" stroke="#52525b" stroke-width="3" /><circle cx="58" cy="20" r="5" fill="#3b82f6" stroke="none" /><path d="M58 27 L56 42 L46 56 M56 42 L68 55" stroke="#fafafa" stroke-width="3" /><path d="M57 31 L68 36 M57 31 L48 37" stroke="#93c5fd" stroke-width="2.5" /></svg>`
+      },
+      cardioBike: {
+        gif: 'https://lh3.googleusercontent.com/d/1USX5eQlLGpidME2Cs2uZS9kYsUQPJ1GO',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="42" cy="56" r="10" stroke="#52525b" /><path d="M42 56 L58 38 L78 26 M52 44 L44 38" stroke="#52525b" /><circle cx="58" cy="18" r="5" fill="#3b82f6" stroke="none" /><path d="M56 24 L46 38 L56 52 M56 26 L74 28" stroke="#fafafa" stroke-width="3" /></svg>`
+      },
+      cardioBikeLight: {
+        gif: 'https://lh3.googleusercontent.com/d/1GSq9HkTKA_HuS1jJx0bBPf4DVT6Ufhek',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><circle cx="42" cy="56" r="10" stroke="#52525b" /><path d="M42 56 L58 38 L78 26 M52 44 L44 38" stroke="#52525b" /><circle cx="58" cy="18" r="5" fill="#3b82f6" stroke="none" /><path d="M56 24 L46 38 L56 52 M56 26 L74 28" stroke="#fafafa" stroke-width="3" /></svg>`
+      },
+      calfRaise: {
+        gif: 'https://lh3.googleusercontent.com/d/14mPRmuYKXGGHKmSMiJW2WWDDvH2s451-',
+        svg: `<svg viewBox="0 0 120 80" class="w-full h-full text-blue-400" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="15" y1="68" x2="105" y2="68" stroke="#3f3f46" /><rect x="44" y="60" width="24" height="8" rx="1.5" stroke="#52525b" /><circle cx="56" cy="18" r="5" fill="#3b82f6" stroke="none" /><line x1="56" y1="25" x2="56" y2="45" stroke="#93c5fd" stroke-width="3.5" /><path d="M56 45 L56 57 L62 60" stroke="#fafafa" stroke-width="3.5" /><path d="M44 26 L68 26" stroke="#ef4444" stroke-width="3" /><path d="M76 58 L76 46" stroke="#3b82f6" stroke-width="2" /></svg>`
+      }
     };
+
+    function renderExerciseMediaHTML(mediaKey) {
+      const media = EXERCISE_MEDIA[mediaKey] || EXERCISE_MEDIA.legPress;
+      return `
+        <div class="w-full h-full rounded-xl bg-white border border-borderSubtle overflow-hidden relative flex items-center justify-center group">
+          <img
+            src="${media.gif}"
+            alt="Animação do exercício"
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-contain group-hover:scale-105 transition duration-300"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="absolute inset-0 bg-zinc-950 items-center justify-center p-2 hidden">
+            ${media.svg}
+          </div>
+        </div>
+      `;
+    }
 
     // Programas completos por aluna (Carol e Luciene)
     const STUDENT_PROGRAMS = {
@@ -825,7 +732,7 @@
                   'Empurre a plataforma sem travar os joelhos no final da extensão.'
                 ],
                 posture: 'Mantenha a lombar apoiada no encosto durante todo o movimento e não trave os joelhos no topo.',
-                svg: SVG_ICONS.legPress
+                mediaKey: 'legPress'
               },
               {
                 id: 'a-2',
@@ -844,7 +751,7 @@
                   'Retorne devagar à posição inicial sem deixar as placas baterem.'
                 ],
                 posture: 'Mantenha as costas apoiadas no encosto e segure nas alças laterais para estabilizar o tronco.',
-                svg: SVG_ICONS.legExtension
+                mediaKey: 'legExtension'
               },
               {
                 id: 'a-3',
@@ -862,7 +769,7 @@
                   'Retorne lentamente até estender os joelhos sem movimentos bruscos.'
                 ],
                 posture: 'Mantenha a coluna apoiada no encosto e evite levantar o quadril do assento.',
-                svg: SVG_ICONS.legCurl
+                mediaKey: 'legCurl'
               },
               {
                 id: 'a-4',
@@ -880,7 +787,7 @@
                   'Empurre as alças à frente de maneira controlada e retorne devagar.'
                 ],
                 posture: 'Mantenha os ombros encaixados no encosto, longe das orelhas.',
-                svg: SVG_ICONS.chestPress
+                mediaKey: 'chestPress'
               },
               {
                 id: 'a-5',
@@ -898,7 +805,7 @@
                   'Retorne à posição inicial controlando o peso.'
                 ],
                 posture: 'Mantenha o tronco estável contra o apoio, sem balançar para trás.',
-                svg: SVG_ICONS.seatedRow
+                mediaKey: 'seatedRow'
               },
               {
                 id: 'a-6',
@@ -916,7 +823,7 @@
                   'Retorne devagar à posição inicial mantendo a tensão no abdômen.'
                 ],
                 posture: 'Evite puxar o pescoço com os braços; concentre a força na contração abdominal.',
-                svg: SVG_ICONS.crunchMachine
+                mediaKey: 'crunchMachine'
               },
               {
                 id: 'a-cardio',
@@ -937,7 +844,7 @@
                   'Nos últimos 2 minutos, reduza gradualmente para desaceleração.'
                 ],
                 posture: 'Olhe para frente e mantenha os ombros relaxados.',
-                svg: SVG_ICONS.cardioTreadmill
+                mediaKey: 'cardioTreadmill'
               }
             ]
           },
@@ -961,7 +868,7 @@
                 name: 'Agachamento no Smith até amplitude confortável',
                 muscle: 'Quadríceps e glúteos',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Começar com pouca carga e priorizar a técnica até amplitude confortável.',
+                tip: 'Começar com pouca carga, priorizando a técnica e amplitude confortável.',
                 timerSeconds: 75,
                 timerLabel: 'Descanso 75s',
                 isCardio: false,
@@ -972,7 +879,7 @@
                   'Suba empurrando o chão com os calcanhares e mantendo os joelhos alinhados.'
                 ],
                 posture: 'Mantenha o abdômen firme, peito aberto e joelhos apontando na mesma direção dos pés.',
-                svg: SVG_ICONS.squat
+                mediaKey: 'squatSmith'
               },
               {
                 id: 'b-2',
@@ -980,7 +887,7 @@
                 name: 'Elevação pélvica na máquina',
                 muscle: 'Glúteos',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Evitar compensar com a lombar; focar na contração dos glúteos.',
+                tip: 'Subir o quadril contraindo os glúteos, sem compensar com a lombar.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -991,15 +898,15 @@
                   'Desça controladamente até a posição inicial.'
                 ],
                 posture: 'Mantenha o queixo levemente voltado para o peito para proteger a coluna lombar.',
-                svg: SVG_ICONS.hipThrust
+                mediaKey: 'hipThrust'
               },
               {
                 id: 'b-3',
                 number: '03',
                 name: 'Cadeira abdutora',
-                muscle: 'Glúteo médio / lateral',
+                muscle: 'Glúteo médio',
                 prescription: '2 séries × 15 repetições · Descanso: 60–90s',
-                tip: 'Controlar a abertura e o retorno sem bater as placas.',
+                tip: 'Controlar bem a abertura e o retorno sem deixar o peso bater.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1009,15 +916,15 @@
                   'Segure brevemente na abertura máxima e retorne devagar.'
                 ],
                 posture: 'Mantenha a coluna ereta e o tronco apoiado durante todas as 15 repetições.',
-                svg: SVG_ICONS.abductor
+                mediaKey: 'abductor'
               },
               {
                 id: 'b-4',
                 number: '04',
                 name: 'Puxada frontal na polia',
-                muscle: 'Costas e bíceps',
+                muscle: 'Costas',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Evitar jogar o tronco para trás durante a puxada.',
+                tip: 'Puxar a barra em direção ao peito superior, evitando jogar o tronco para trás.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1027,15 +934,15 @@
                   'Retorne os braços para cima de forma controlada até estender quase totalmente.'
                 ],
                 posture: 'Mantenha o tronco praticamente vertical, evitando balançar para trás.',
-                svg: SVG_ICONS.latPulldown
+                mediaKey: 'latPulldown'
               },
               {
                 id: 'b-5',
                 number: '05',
-                name: 'Desenvolvimento de ombros na máquina',
+                name: 'Desenvolvimento de ombros',
                 muscle: 'Ombros e tríceps',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Executar com carga leve e controle total na descida.',
+                tip: 'Empurrar para cima controlando a subida e a descida.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1045,7 +952,7 @@
                   'Desça devagar até a altura inicial.'
                 ],
                 posture: 'Mantenha a lombar apoiada no encosto e evite arquear as costas ao empurrar.',
-                svg: SVG_ICONS.shoulderPress
+                mediaKey: 'shoulderPress'
               },
               {
                 id: 'b-6',
@@ -1053,7 +960,7 @@
                 name: 'Tríceps na polia com corda',
                 muscle: 'Tríceps',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Manter os cotovelos fixos ao lado do corpo.',
+                tip: 'Manter os cotovelos fixos ao lado do corpo ao estender os braços.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1063,15 +970,15 @@
                   'Retorne devagar até cerca de 90 graus sem mover os ombros.'
                 ],
                 posture: 'Deixe os ombros estáveis e evite balançar o corpo para ajudar no movimento.',
-                svg: SVG_ICONS.tricepsRope
+                mediaKey: 'tricepsRope'
               },
               {
                 id: 'b-cardio',
                 number: 'CARDIO',
-                name: 'Bicicleta ergométrica',
+                name: 'Bicicleta Ergométrica',
                 muscle: 'Cardio ao final',
                 prescription: '10 minutos · Intensidade leve a moderada',
-                tip: 'Pedalar em intensidade leve a moderada, desacelerando nos últimos 2 minutos.',
+                tip: 'Intensidade leve a moderada, desacelerando nos últimos 2 minutos.',
                 timerSeconds: 600,
                 timerLabel: 'Bicicleta 10m',
                 isCardio: true,
@@ -1084,7 +991,7 @@
                   'Mantenha cadência confortável de leve a moderada por 8 a 10 minutos.'
                 ],
                 posture: 'Mantenha a coluna confortável e os ombros relaxados no guidão.',
-                svg: SVG_ICONS.cardioBike
+                mediaKey: 'cardioBike'
               }
             ]
           },
@@ -1108,7 +1015,7 @@
                 name: 'Cadeira flexora',
                 muscle: 'Posterior de coxa',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Utilizar carga que permita controlar todas as repetições.',
+                tip: 'Movimento contínuo e controlado.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1118,15 +1025,15 @@
                   'Retorne devagar à posição inicial.'
                 ],
                 posture: 'Mantenha costas e quadril apoiados durante toda a série.',
-                svg: SVG_ICONS.legCurl
+                mediaKey: 'legCurl'
               },
               {
                 id: 'c-2',
                 number: '02',
                 name: 'Agachamento com halter (Goblet)',
-                muscle: 'Quadríceps, glúteos e core',
+                muscle: 'Pernas e core',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Segurar o halter próximo ao peito e agachar em amplitude confortável.',
+                tip: 'Segurar o halter próximo ao peito, mantendo o tronco erguido.',
                 timerSeconds: 75,
                 timerLabel: 'Descanso 75s',
                 isCardio: false,
@@ -1136,15 +1043,15 @@
                   'Suba mantendo o tronco firme e o olhar para frente.'
                 ],
                 posture: 'Mantenha o peito erguido e os cotovelos apontados para baixo.',
-                svg: SVG_ICONS.squat
+                mediaKey: 'gobletSquat'
               },
               {
                 id: 'c-3',
                 number: '03',
                 name: 'Stiff com halteres leves',
-                muscle: 'Posterior de coxa e glúteos',
+                muscle: 'Posterior e glúteos',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Manter a coluna neutra e não tentar alcançar o chão com os halteres.',
+                tip: 'Manter a coluna neutra e flexionar levemente os joelhos.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1154,15 +1061,15 @@
                   'Desça somente até onde a coluna permanecer neutra (sem tentar alcançar o chão) e retorne.'
                 ],
                 posture: 'Coluna totalmente neutra e abdômen contraído. Interrompa imediatamente se sentir desconforto lombar.',
-                svg: SVG_ICONS.stiffDumbbell
+                mediaKey: 'stiffDumbbell'
               },
               {
                 id: 'c-4',
                 number: '04',
                 name: 'Supino inclinado na máquina',
-                muscle: 'Peitoral superior e tríceps',
+                muscle: 'Peitoral superior',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Controlar todas as repetições sem pressa.',
+                tip: 'Controlar a descida e estender os braços sem travar os cotovelos.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1172,15 +1079,15 @@
                   'Retorne lentamente à posição inicial.'
                 ],
                 posture: 'Mantenha as costas apoiadas no banco inclinado e os ombros estáveis.',
-                svg: SVG_ICONS.chestPress
+                mediaKey: 'chestPress'
               },
               {
                 id: 'c-5',
                 number: '05',
                 name: 'Remada baixa na polia',
-                muscle: 'Costas e bíceps',
+                muscle: 'Costas',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Puxar com postura ereta e controlar o retorno.',
+                tip: 'Puxar em direção ao abdômen inferior com postura firme.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1190,7 +1097,7 @@
                   'Estenda os braços de volta devagar sem curvar a coluna.'
                 ],
                 posture: 'Mantenha a coluna neutra e o peito aberto durante toda a série.',
-                svg: SVG_ICONS.seatedRow
+                mediaKey: 'seatedRow'
               },
               {
                 id: 'c-6',
@@ -1198,7 +1105,7 @@
                 name: 'Rosca bíceps com halteres',
                 muscle: 'Bíceps',
                 prescription: '2 séries × 12 repetições · Descanso: 60–90s',
-                tip: 'Evitar balançar o tronco; subir e descer os halteres com controle.',
+                tip: 'Flexionar os cotovelos sem balançar o tronco.',
                 timerSeconds: 60,
                 timerLabel: 'Descanso 60s',
                 isCardio: false,
@@ -1208,15 +1115,15 @@
                   'Desça lentamente até estender os braços.'
                 ],
                 posture: 'Mantenha os cotovelos próximos à lateral do corpo e o abdômen firme.',
-                svg: SVG_ICONS.bicepsCurl
+                mediaKey: 'bicepsCurl'
               },
               {
                 id: 'c-cardio',
                 number: 'CARDIO',
-                name: 'Caminhada na esteira ou bicicleta',
-                muscle: 'Cardio ao final',
-                prescription: '10 minutos · Intensidade leve a moderada',
-                tip: 'Escolher esteira ou bicicleta e finalizar com 2 minutos de desaceleração.',
+                name: 'Cardio Final',
+                muscle: 'Esteira ou Bicicleta',
+                prescription: '10 minutos · Ritmo moderado',
+                tip: 'Ritmo moderado para encerrar a sessão.',
                 timerSeconds: 600,
                 timerLabel: 'Cardio 10m',
                 isCardio: true,
@@ -1229,13 +1136,12 @@
                   'Diminua o ritmo nos 2 minutos finais para recuperar a respiração.'
                 ],
                 posture: 'Postura confortável e respiração regular.',
-                svg: SVG_ICONS.cardioTreadmill
+                mediaKey: 'cardioFinal'
               }
             ]
           }
         },
         infoSectionsHTML: `
-          <!-- 4. ORGANIZAÇÃO DOS 50 MINUTOS (CAROL) -->
           <section aria-labelledby="sessao-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
@@ -1279,7 +1185,6 @@
             </p>
           </section>
 
-          <!-- 5. PROGRESSÃO DE TREINAMENTO (8 SEMANAS) -->
           <section aria-labelledby="progressao-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div>
               <h2 id="progressao-heading" class="text-lg font-bold text-white">Progressão de treinamento</h2>
@@ -1324,7 +1229,6 @@
             </div>
           </section>
 
-          <!-- 6. CUIDADOS ESPECIAIS POR CONTA DO HISTÓRICO COM MOUNJARO -->
           <section aria-labelledby="mounjaro-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div class="space-y-1">
               <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">Histórico clínico · -17 kg eliminados</span>
@@ -1366,7 +1270,6 @@
             </div>
           </section>
 
-          <!-- 7. COMO AVALIAR A EVOLUÇÃO DA CAROL -->
           <section aria-labelledby="evolucao-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div>
               <h2 id="evolucao-heading" class="text-lg font-bold text-white">Como avaliar a evolução da Carol</h2>
@@ -1384,7 +1287,6 @@
             <p class="text-xs text-zinc-300">O objetivo é observar se está perdendo medidas, ganhando força e preservando a musculatura.</p>
           </section>
 
-          <!-- 8. RECOMENDAÇÃO DE PLANEJAMENTO INICIAL -->
           <footer class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderSubtle pb-4">
               <div>
@@ -1458,7 +1360,7 @@
                   'Desça devagar segurando o retorno até a posição inicial.'
                 ],
                 posture: 'Mantenha as costas apoiadas no encosto e segure nas alças laterais.',
-                svg: SVG_ICONS.legExtension
+                mediaKey: 'legExtension'
               },
               {
                 id: 'luc-a-2',
@@ -1476,7 +1378,7 @@
                   'Retorne lentamente à posição inicial sem soltar o peso de uma vez.'
                 ],
                 posture: 'Mantenha o quadril apoiado no banco e segure nas alças frontais para estabilizar.',
-                svg: SVG_ICONS.legCurl
+                mediaKey: 'proneLegCurl'
               },
               {
                 id: 'luc-a-3',
@@ -1495,7 +1397,7 @@
                   'Empurre de volta sem travar completamente os joelhos.'
                 ],
                 posture: 'Mantenha o quadril apoiado o tempo todo e respire de forma contínua.',
-                svg: SVG_ICONS.legPress
+                mediaKey: 'legPressLight'
               },
               {
                 id: 'luc-a-4',
@@ -1513,7 +1415,7 @@
                   'Desça devagar até sentir alongar levemente a panturrilha.'
                 ],
                 posture: 'Mantenha a coluna ereta e faça uma pausa breve no topo e embaixo.',
-                svg: SVG_ICONS.calfRaise
+                mediaKey: 'calfRaise'
               },
               {
                 id: 'luc-a-cardio',
@@ -1534,7 +1436,7 @@
                   'Se estiver bem, caminhe em ritmo leve e confortável por 5 minutos.'
                 ],
                 posture: 'Passos leves e respiração tranquila, sem forçar.',
-                svg: SVG_ICONS.cardioTreadmill
+                mediaKey: 'cardioTreadmill'
               }
             ]
           },
@@ -1568,7 +1470,7 @@
                   'Retorne os braços para cima de forma controlada.'
                 ],
                 posture: 'Mantenha o tronco estável, evitando balançar para trás.',
-                svg: SVG_ICONS.latPulldown
+                mediaKey: 'latPulldown'
               },
               {
                 id: 'luc-b-2',
@@ -1586,7 +1488,7 @@
                   'Retorne devagar mantendo o controle do peso.'
                 ],
                 posture: 'Mantenha as costas e a cabeça apoiadas no encosto e os ombros baixos.',
-                svg: SVG_ICONS.chestPress
+                mediaKey: 'chestPress'
               },
               {
                 id: 'luc-b-3',
@@ -1604,7 +1506,7 @@
                   'Retorne os braços à frente lentamente.'
                 ],
                 posture: 'Mantenha o tronco estável, sem balançar para trás.',
-                svg: SVG_ICONS.seatedRow
+                mediaKey: 'seatedRow'
               },
               {
                 id: 'luc-b-4',
@@ -1622,7 +1524,7 @@
                   'Desça devagar até estender os braços sem soltar o peso.'
                 ],
                 posture: 'Cotovelos estáveis, sem balançar os ombros ou o tronco.',
-                svg: SVG_ICONS.bicepsCurl
+                mediaKey: 'bicepsMachine'
               },
               {
                 id: 'luc-b-cardio',
@@ -1643,7 +1545,7 @@
                   'Pedale em ritmo leve durante 5 minutos, se estiver bem.'
                 ],
                 posture: 'Coluna relaxada e respiração confortável.',
-                svg: SVG_ICONS.cardioBike
+                mediaKey: 'cardioBikeLight'
               }
             ]
           },
@@ -1677,7 +1579,7 @@
                   'Retorne devagar segurando o movimento.'
                 ],
                 posture: 'Tronco ereto e apoiado durante todas as 12 repetições.',
-                svg: SVG_ICONS.abductor
+                mediaKey: 'abductor'
               },
               {
                 id: 'luc-c-2',
@@ -1695,7 +1597,7 @@
                   'Desça controladamente até a posição inicial.'
                 ],
                 posture: 'Queixo levemente voltado para o peito e abdômen firme.',
-                svg: SVG_ICONS.hipThrust
+                mediaKey: 'hipThrustLuciene'
               },
               {
                 id: 'luc-c-3',
@@ -1713,7 +1615,7 @@
                   'Retorne lentamente à posição inicial.'
                 ],
                 posture: 'Costas apoiadas e quadril estável no assento.',
-                svg: SVG_ICONS.legCurl
+                mediaKey: 'legCurl'
               },
               {
                 id: 'luc-c-4',
@@ -1731,7 +1633,7 @@
                   'Desça devagar até a altura inicial.'
                 ],
                 posture: 'Mantenha a lombar apoiada no encosto e evite arquear as costas ao empurrar.',
-                svg: SVG_ICONS.shoulderPress
+                mediaKey: 'shoulderPress'
               },
               {
                 id: 'luc-c-cardio',
@@ -1752,13 +1654,12 @@
                   'Se estiver bem, caminhe em ritmo leve durante 5 minutos.'
                 ],
                 posture: 'Ritmo leve que permita respirar sem cansaço excessivo.',
-                svg: SVG_ICONS.cardioTreadmill
+                mediaKey: 'cardioTreadmill'
               }
             ]
           }
         },
         infoSectionsHTML: `
-          <!-- 6. ORGANIZAÇÃO DOS 50 MINUTOS (LUCIENE) -->
           <section aria-labelledby="sessao-luc-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
@@ -1803,7 +1704,6 @@
             </div>
           </section>
 
-          <!-- 7. PROGRESSÃO NAS PRIMEIRAS 8 SEMANAS (LUCIENE) -->
           <section aria-labelledby="progressao-luc-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div>
               <h2 id="progressao-luc-heading" class="text-lg font-bold text-white">Progressão nas primeiras 8 semanas</h2>
@@ -1849,7 +1749,6 @@
             </div>
           </section>
 
-          <!-- 8. CUIDADOS ESPECIAIS COM O MOUNJARO (USO ATUAL — 3 SEMANAS) -->
           <section aria-labelledby="mounjaro-luc-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div class="space-y-1">
               <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">Atenção prioritária · Uso há 3 semanas</span>
@@ -1890,7 +1789,6 @@
             </div>
           </section>
 
-          <!-- 9. AVALIAÇÃO DE RESULTADOS (LUCIENE) -->
           <section aria-labelledby="avaliacao-luc-heading" class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div>
               <h2 id="avaliacao-luc-heading" class="text-lg font-bold text-white">Avaliação de resultados</h2>
@@ -1939,7 +1837,6 @@
             <p class="text-xs text-zinc-300">Não devemos olhar apenas para o peso. A preservação da massa muscular e a melhora da capacidade física são resultados igualmente importantes.</p>
           </section>
 
-          <!-- 10. RECOMENDAÇÃO FINAL (LUCIENE) -->
           <footer class="bg-graphite border border-borderSubtle rounded-2xl p-5 sm:p-6 shadow-lg space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderSubtle pb-4">
               <div>
@@ -1962,15 +1859,14 @@
       }
     };
 
-    // Estado da aplicação (salvo no localStorage para não perder progresso no celular)
-    const STORAGE_KEY = 'meu_treino_carol_luciene_v3';
+    // Estado da aplicação
+    const STORAGE_KEY = 'meu_treino_carol_luciene_v5';
     const STUDENTS_STORAGE_KEY = 'meu_treino_alunos_v1';
     let completedSet = new Set();
     let currentStudentProgramKey = 'carol';
     let currentWorkoutTab = 'A';
     const timersState = {};
 
-    // Inicializa estado dos cronômetros para todos os exercícios de todas as alunas
     function initAllTimers() {
       Object.values(STUDENT_PROGRAMS).forEach((program) => {
         Object.values(program.workouts).forEach((plan) => {
@@ -1987,7 +1883,6 @@
     }
     initAllTimers();
 
-    // Lista inicial padrão de alunos (Carol e Luciene com Fichas A, B e C completas)
     const DEFAULT_STUDENTS = [
       {
         id: 'carol',
@@ -2014,7 +1909,6 @@
     let studentsList = [...DEFAULT_STUDENTS];
     let currentViewingStudentId = null;
 
-    // Carregar alunos personalizados salvos no localStorage
     function loadStudents() {
       try {
         const saved = localStorage.getItem(STUDENTS_STORAGE_KEY);
@@ -2025,26 +1919,23 @@
           }
         }
       } catch (e) {
-        console.warn('Não foi possível ler a lista de alunos.', e);
+        console.warn(e);
       }
     }
 
-    // Salvar apenas os alunos adicionados pelo usuário
     function saveCustomStudents() {
       try {
         const customOnly = studentsList.filter((s) => s.isCustom);
         localStorage.setItem(STUDENTS_STORAGE_KEY, JSON.stringify(customOnly));
       } catch (e) {
-        console.warn('Não foi possível salvar a lista de alunos.', e);
+        console.warn(e);
       }
     }
 
-    // Retorna o programa ativo (Carol ou Luciene)
     function getActiveProgram() {
       return STUDENT_PROGRAMS[currentStudentProgramKey] || STUDENT_PROGRAMS.carol;
     }
 
-    // Renderiza cabeçalho, resumo e blocos informativos específicos da aluna selecionada
     function renderStudentProgramShell() {
       const program = getActiveProgram();
 
@@ -2069,7 +1960,6 @@
       document.getElementById('student-info-sections').innerHTML = program.infoSectionsHTML;
     }
 
-    // Troca entre Treino A, Treino B e Treino C da aluna ativa
     function switchWorkoutTab(tabKey) {
       const program = getActiveProgram();
       if (!program.workouts[tabKey]) return;
@@ -2111,7 +2001,6 @@
       updateHeaderProgress();
     }
 
-    // Navegação entre Telas (Home <-> Ficha da Carol/Luciene <-> Perfil em montagem)
     function showHomeView() {
       document.getElementById('workout-view').classList.add('hidden');
       document.getElementById('placeholder-student-view').classList.add('hidden');
@@ -2153,7 +2042,6 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // Renderiza os cartões dos alunos + botão "+" na Tela Inicial
     function renderStudentsGrid() {
       const grid = document.getElementById('students-grid');
       const countBadge = document.getElementById('students-count-badge');
@@ -2225,7 +2113,6 @@
         })
         .join('');
 
-      // Botão "+" fiel ao rascunho para cadastrar novo aluno
       const addButtonHTML = `
         <button
           type="button"
@@ -2245,7 +2132,6 @@
       grid.innerHTML = studentCardsHTML + addButtonHTML;
     }
 
-    // Modal de Adicionar Aluno
     function openAddStudentModal() {
       const modal = document.getElementById('add-student-modal');
       modal.classList.remove('hidden');
@@ -2262,7 +2148,6 @@
       document.getElementById('add-student-form').reset();
     }
 
-    // Carregar progresso salvo
     function loadProgress() {
       try {
         const saved = localStorage.getItem(STORAGE_KEY);
@@ -2273,27 +2158,24 @@
           }
         }
       } catch (e) {
-        console.warn('Não foi possível ler o armazenamento local.', e);
+        console.warn(e);
       }
     }
 
-    // Salvar progresso
     function saveProgress() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify([...completedSet]));
       } catch (e) {
-        console.warn('Não foi possível salvar no armazenamento local.', e);
+        console.warn(e);
       }
     }
 
-    // Formata segundos para MM:SS
     function formatTime(totalSeconds) {
       const mins = Math.floor(totalSeconds / 60);
       const secs = totalSeconds % 60;
       return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
     }
 
-    // Exibe notificação discreta na tela (sem alert)
     let toastTimeout = null;
     function showToast(message) {
       const toast = document.getElementById('toast-notification');
@@ -2309,7 +2191,6 @@
       }, 4500);
     }
 
-    // Som suave opcional ao encerrar o descanso usando Web Audio API
     function playBeep() {
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
@@ -2325,12 +2206,9 @@
         gain.connect(ctx.destination);
         osc.start();
         osc.stop(ctx.currentTime + 0.45);
-      } catch (e) {
-        // Ignora caso o navegador bloqueie áudio automático
-      }
+      } catch (e) {}
     }
 
-    // Auxiliar para encontrar um exercício em qualquer ficha da Carol ou da Luciene
     function findExerciseById(id) {
       for (const program of Object.values(STUDENT_PROGRAMS)) {
         for (const plan of Object.values(program.workouts)) {
@@ -2341,7 +2219,6 @@
       return null;
     }
 
-    // Atualiza a barra de progresso do cabeçalho referente à ficha selecionada
     function updateHeaderProgress() {
       const program = getActiveProgram();
       const plan = program.workouts[currentWorkoutTab];
@@ -2363,7 +2240,6 @@
       }
     }
 
-    // Alterna conclusão de um exercício
     function toggleExerciseDone(id) {
       if (completedSet.has(id)) {
         completedSet.delete(id);
@@ -2375,7 +2251,6 @@
       updateCardVisualState(id);
     }
 
-    // Atualiza visual do cartão quando marcado/desmarcado
     function updateCardVisualState(id) {
       const card = document.getElementById(`card-${id}`);
       const checkBtn = document.getElementById(`check-${id}`);
@@ -2395,7 +2270,6 @@
       }
     }
 
-    // Controles do Cronômetro Integrado
     function startTimer(id, customSeconds = null) {
       const state = timersState[id];
       if (!state) return;
@@ -2467,14 +2341,13 @@
       }
     }
 
-    // Abre o modal de demonstração
     function openDemoModal(id) {
       const ex = findExerciseById(id);
       if (!ex) return;
 
       document.getElementById('modal-badge').textContent = `${ex.number} · ${ex.muscle}`;
       document.getElementById('modal-title').textContent = ex.name;
-      document.getElementById('modal-illustration').innerHTML = ex.svg;
+      document.getElementById('modal-illustration').innerHTML = renderExerciseMediaHTML(ex.mediaKey);
       document.getElementById('modal-posture').textContent = ex.posture;
 
       const stepsContainer = document.getElementById('modal-steps');
@@ -2493,7 +2366,6 @@
       modal.classList.remove('flex');
     }
 
-    // Renderiza todos os cartões de exercícios da ficha atualmente selecionada
     function renderExercises() {
       const container = document.getElementById('exercises-list');
       const program = getActiveProgram();
@@ -2504,7 +2376,6 @@
         const state = timersState[ex.id];
         const currentRemaining = state ? state.remaining : ex.timerSeconds;
 
-        // Opções de tempo extra para descanso (60s / 90s / 120s) ou cardio (5m / 8m / 10m)
         const quickOptions = ex.quickOptions || [
           { label: '60s', secs: 60 },
           { label: '90s', secs: 90 },
@@ -2533,10 +2404,9 @@
             }"
           >
             <div class="flex flex-col sm:flex-row gap-4">
-              <!-- Coluna Esquerda: Ilustração SVG + Botão Demonstração -->
               <div class="flex sm:flex-col items-center justify-between sm:justify-start gap-3 sm:w-32 shrink-0">
-                <div class="w-24 h-16 sm:w-full sm:h-20 rounded-xl bg-zinc-900/90 border border-borderSubtle p-2 flex items-center justify-center">
-                  ${ex.svg}
+                <div class="w-24 h-16 sm:w-full sm:h-24 rounded-xl overflow-hidden border border-borderSubtle">
+                  ${renderExerciseMediaHTML(ex.mediaKey)}
                 </div>
                 <button
                   type="button"
@@ -2547,11 +2417,10 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                     <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                   </svg>
-                  Ver demonstração
+                  Ver GIF / Dica
                 </button>
               </div>
 
-              <!-- Coluna Direita: Detalhes, Checkbox e Cronômetro -->
               <div class="flex-1 space-y-3">
                 <div class="flex items-start justify-between gap-3">
                   <div>
@@ -2568,7 +2437,6 @@
                     </p>
                   </div>
 
-                  <!-- Botão / Checkbox de Concluir Exercício -->
                   <button
                     id="check-${ex.id}"
                     type="button"
@@ -2586,7 +2454,6 @@
                   </button>
                 </div>
 
-                <!-- Prescrição e Dica Rápida -->
                 <div class="space-y-1.5">
                   <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-zinc-900 border border-zinc-800 text-xs sm:text-sm font-semibold text-zinc-200">
                     <span class="w-1.5 h-1.5 rounded-full ${ex.isCardio ? 'bg-emerald-500' : 'bg-red-500'}"></span>
@@ -2597,7 +2464,6 @@
                   </p>
                 </div>
 
-                <!-- Cronômetro de Descanso / Atividade Integrado -->
                 <div
                   id="timer-box-${ex.id}"
                   class="pt-2.5 mt-2 border-t border-borderSubtle/80 flex flex-wrap items-center justify-between gap-2 rounded-xl px-3 py-2 bg-zinc-900/75 border border-zinc-800/90 transition"
@@ -2638,7 +2504,6 @@
       }).join('');
     }
 
-    // Eventos globais após o carregamento da página
     document.addEventListener('DOMContentLoaded', () => {
       loadProgress();
       loadStudents();
@@ -2646,11 +2511,9 @@
       renderStudentProgramShell();
       switchWorkoutTab('A');
 
-      // Botões de voltar para a Tela Inicial
       document.getElementById('back-to-home-btn').addEventListener('click', showHomeView);
       document.getElementById('back-from-placeholder-btn').addEventListener('click', showHomeView);
 
-      // Modal de novo aluno
       document.getElementById('close-add-student-btn').addEventListener('click', closeAddStudentModal);
       document.getElementById('cancel-add-student-btn').addEventListener('click', closeAddStudentModal);
       document.getElementById('add-student-modal').addEventListener('click', (e) => {
@@ -2684,7 +2547,6 @@
         showToast(`Aluno(a) ${nameInput} adicionado(a) com sucesso!`);
       });
 
-      // Remover aluno personalizado
       document.getElementById('delete-custom-student-btn').addEventListener('click', () => {
         if (!currentViewingStudentId) return;
         const removed = studentsList.find((s) => s.id === currentViewingStudentId);
@@ -2695,7 +2557,7 @@
           showToast(`Perfil de ${removed.name} removido.`);
         }
       });
-      // Botão de reiniciar a ficha atualmente selecionada (A, B ou C)
+
       document.getElementById('reset-workout-btn').addEventListener('click', () => {
         const program = getActiveProgram();
         const plan = program.workouts[currentWorkoutTab];
@@ -2709,7 +2571,6 @@
         showToast(`${plan.label} de ${program.name} (${plan.day}) reiniciado com sucesso!`);
       });
 
-      // Eventos de fechamento do modal
       document.getElementById('close-modal-btn').addEventListener('click', closeDemoModal);
       document.getElementById('modal-confirm-btn').addEventListener('click', closeDemoModal);
       document.getElementById('demo-modal').addEventListener('click', (e) => {
